@@ -1,0 +1,14 @@
+export { contains } from './functions/contains';
+export { exclude } from './functions/exclude';
+export { expand } from './functions/expand';
+export { fromMask } from './functions/from-mask';
+export { fromRange } from './functions/from-range';
+export { merge } from './functions/merge';
+export { normalize } from './functions/normalize';
+export { overlap } from './functions/overlap';
+export { parse, type ParsedCIDR } from './functions/parse';
+export { sort } from './functions/sort';
+export { toMask } from './functions/to-mask';
+export { toRange, type IPRange } from './functions/to-range';
+export type { IP } from '@se-oss/ip-address';
+export type * from './typings';

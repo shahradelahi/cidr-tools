@@ -1,0 +1,15 @@
+import { defineConfig } from 'vitest/config';
+
+export default defineConfig({
+  test: {
+    environment: 'node',
+    testTimeout: 20000,
+    globals: true,
+    exclude: ['**/node_modules/**', '**/dist/**', '**/examples-DONT_REMOVE/**'],
+  },
+  resolve: {
+    alias: {
+      '@': '/src',
+    },
+  },
+});
