@@ -1,8 +1,16 @@
 {
   "name": "@se-oss/cidr-tools",
   "version": "0.0.0",
-  "description": "",
-  "keywords": [],
+  "description": "Tools to work with IPv4 and IPv6 CIDR.",
+  "keywords": [
+    "cidr",
+    "ip",
+    "ipv4",
+    "ipv6",
+    "network",
+    "subnet",
+    "ip-address"
+  ],
   "homepage": "https://github.com/shahradelahi/cidr-tools",
   "repository": "github:shahradelahi/cidr-tools",
   "license": "MIT",
