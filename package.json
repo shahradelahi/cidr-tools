@@ -1,6 +1,6 @@
 {
   "name": "@se-oss/cidr-tools",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Tools to work with IPv4 and IPv6 CIDR.",
   "keywords": [
     "cidr",
